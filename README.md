@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/anko65126/tiny-rle-74/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
 [![reward](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/anko65126/tiny-rle-74/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
 
-Run-length encoder in 219 bytes of Node 22: reads every /input/<id>.in, writes each /output/<id>.out.
+Run-length encoder in 287 bytes of Node 22: reads every /input/<id>.in (or MAKEFUN_INPUT_DIR), writes each /output/<id>.out.
 
 ## Run it
 
